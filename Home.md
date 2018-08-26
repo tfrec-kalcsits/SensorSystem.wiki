@@ -1,0 +1,1 @@
+Welcome to the wiki for the SensorSystem project. This project was developed at the Washington State University Tree Fruit Research Center to create a network of Arduino and Raspberry Pi powered devices to automate fruit measurement and automatically upload readings to the internet.
